@@ -12,11 +12,11 @@
 
 
 ### 🛠️ Tech Stack
-* Java Spring Boot, Python, Nextjs
+* Java Spring Boot, Python, MariaDB, Redis, RabbitMQ, MongoDB
 
 ### 📫 Let's Connect
 - 🌐 **Portfolio:** [Visit my website](https://my-portfolio-phucvo1412s-projects.vercel.app/) 
 - ✉️ **Email:** hoangphuc141204@gmail.com
-- 🔗 **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/ho%C3%A0ng-ph%C3%BAc-b470a2356/)
+- 🔗 **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/phuc-vo-b470a2356/)
 
 ---
